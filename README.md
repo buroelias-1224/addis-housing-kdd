@@ -12,6 +12,7 @@ Was the price gap between Bole and Lemi Kura as large for sales as it was for re
 - Abenezer Yirga
 - Efrata Elias
 - Buro Elias
+- Sifen Abebe
 
 ## Main finding
 
