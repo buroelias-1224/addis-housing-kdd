@@ -4,6 +4,15 @@ Was the price gap between Bole and Lemi Kura as large for sales as it was for re
 
 [Read the analysis](Addis-Housing-KDD.ipynb) · [View the presentation source](docs/index.html) · [Data source](https://doi.org/10.5281/zenodo.11205969)
 
+## Team members
+
+- Hermela Zerihu
+- Wintana Demoz
+- Kalab Zewedagegnew
+- Abenezer Yirga
+- Efrata Elias
+- Buro Elias
+
 ## Main finding
 
 The gap was larger for rentals. Median monthly asking rent per square metre in Bole was **1.99 times** the figure in Lemi Kura. For sale listings the ratio was **1.22**.
