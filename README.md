@@ -51,6 +51,8 @@ Run the cells in order. The notebook saves four charts and four summary tables i
 
 Of 85,400 original ads, 44,836 remained after selection and cleaning. The analysis uses DuckDB for the location and time comparisons, K-means for grouping homes, and separate regression models for 6,004 rental and 38,832 sale ads.
 
+Cleaning removed 20,052 exact duplicates, 1,921 invalid ads, 3,491 source-flagged outliers, and 5,761 estimated sizes, and linked near-copies into `ad_group` to avoid data leakage.
+
 | Test result | Monthly rent | Sale price |
 | --- | ---: | ---: |
 | Linear regression R² | 0.710 | 0.710 |
