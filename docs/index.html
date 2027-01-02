@@ -66,7 +66,7 @@ h2{font-size:clamp(1.9rem,3.2vw,46px)}.fine{margin-top:8px}
 <section data-title="Clustering"><div class="kicker">04 &nbsp; / &nbsp; K-means clustering</div>
 <div class="title"><h2>How I grouped similar homes</h2><div class="buttons market" id="clusterMarket"></div></div>
 <div class="grid" id="clusterGrid"><div><div class="cap">Choosing the number of groups</div><div id="chosen" class="number"></div>
-<div id="curve"></div><p class="fine">I tried 2 to 8 groups and chose the number with the highest silhouette score. A score of 0.235 suggests that some groups overlap.</p></div>
+<div id="curve"></div><p class="fine">I tested 2 to 8 groups and selected the number with the highest silhouette score. The score of 0.235 indicates that the clusters overlap, so I interpret each group using its property profile rather than treating the groups as completely separate housing categories.</p></div>
 <div class="panel"><h3 id="profileTitle"></h3><div id="profiles"></div><p class="fine">The table shows medians for size, bedrooms and price per m². I also used bathrooms, amenity count and distance to Meskel Square. I standardised all six features.</p></div></div>
 </section>
 <section data-title="Evaluation"><div class="kicker">04–05 &nbsp; / &nbsp; Regression and evaluation</div>
@@ -88,7 +88,7 @@ h2{font-size:clamp(1.9rem,3.2vw,46px)}.fine{margin-top:8px}
 </section>
 <section data-title="Anomaly review"><div class="kicker">04–05 &nbsp; / &nbsp; Anomaly detection</div><div class="title"><h2>Which asking prices stood out?</h2><div class="buttons market" id="reviewMarket"></div></div>
 <div class="grid"><div class="panel"><div class="buttons" id="cases"><button data-index="0">Near estimate</button><button data-index="1">High</button><button data-index="2">Low</button></div>
-<div id="case" aria-live="polite"></div></div><div><div class="cap">Five-fold cross-validation</div><div class="number" id="nFlag"></div><p id="flagSum"></p><div class="divider"></div><p>I compared the log asking price of each ad with a prediction based on other ads. I flagged the listing if the standardised error was above 2.5 or below −2.5.</p>
+<div id="case" aria-live="polite"></div></div><div><div class="cap">Five-fold cross-validation</div><div class="number" id="nFlag"></div><p id="flagSum"></p><div class="divider"></div><p>I compared each listing's log asking price with a prediction based on other ads. Listings with standardised errors above 2.5 or below −2.5 were flagged for review. I also used Isolation Forest to identify unusual combinations of property features. These methods identify different kinds of unusual listings; a flag does not automatically mean the listing is incorrect.</p>
 <p class="callout">Before assuming the price is wrong, I would check the area, the listing details and, for rentals, the payment period.</p></div></div>
 </section>
 <section data-title="Conclusion"><div class="kicker">Findings and limitations</div><div class="title"><h2>What I found</h2></div>
